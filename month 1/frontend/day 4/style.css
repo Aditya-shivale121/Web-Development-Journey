@@ -1,0 +1,21 @@
+
+
+h1{
+    color: red;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.bulb{
+    
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+button{
+    margin: 40px;
+    padding: 10px 20px;
+     justify-content: center;
+  align-items: center;
+}
